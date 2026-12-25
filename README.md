@@ -136,9 +136,7 @@ The test suite uses Python's built-in `unittest` framework:
 python3 -m unittest discover -s tests -v
 ```
 
-All tests should pass on Python 3.10 and newer. Continuous integration
-runs the same suite on every push and pull request; see
-[`.github/workflows/tests.yml`](.github/workflows/tests.yml).
+All tests should pass on Python 3.10 and newer.
 
 ## Contributing
 

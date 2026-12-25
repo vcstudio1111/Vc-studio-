@@ -21,8 +21,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 Please make sure the full suite passes before opening a pull request, and
-add tests for any behaviour you change or add. Continuous integration runs
-the same command on every push and pull request.
+add tests for any behaviour you change or add.
 
 ## Making changes
 
